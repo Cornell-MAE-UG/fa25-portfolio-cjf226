@@ -1,6 +1,7 @@
 ---
 layout: project
 title: ODP 6
+course: MAE2250
 description: MAE2250 Open Design Project assignment number 5.
 image: /assets/images/ODP6.2.png
 ---

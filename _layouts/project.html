@@ -8,6 +8,10 @@ layout: default
 
 {{ content }}
 
-<a href={{ "/projects/" | relative_url }} class="back-arrow">
+{% if page.course == "MAE2250" %}
+<a href="{{ '/projects/MAE2250/' | relative_url }}" class="back-arrow">
+{% else %}
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+{% endif %}
     <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
 </a>

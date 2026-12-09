@@ -1,6 +1,7 @@
 ---
 layout: project
 title: ODP 5
+course: MAE2250
 description: MAE2250 Open Design Project assignment number 5.
 image: /assets/images/Spotted-Lanternfly-1.jpg
 ---
