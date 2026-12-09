@@ -16,7 +16,7 @@ Explore courses and projects by selecting a course below.
     </div>
     <div class="gallery-item">
       <a href="{{ '/projects/MAE3230/' | relative_url }}">
-        <img src="{{ '/assets/images/radio-machine-cad.jpg' | relative_url }}" alt="MAE3230 Fluid Mechanical Dissection" />
+        <img src="{{ '/assets/images/vaccuumpump.jpg?v=2' | relative_url }}" alt="MAE3230 Fluid Mechanical Dissection" />
         <p>MAE3230</p>
       </a>
     </div>
